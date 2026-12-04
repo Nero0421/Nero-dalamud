@@ -14,6 +14,8 @@ https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/repo.json
 - Casexile / 命令大小写修正，API 15
   - 让斜杠命令不区分大小写。输入 `/ND`、`/NEKO` 这类大小写不一致的命令时，会自动修正命令头，后面的参数保持原样。
 
+- [Startrail](plugins/RaceHighlight/README.md)，API 15：好友动态、玩家定位与便捷旅行。
+
 ## 添加插件
 
 后续新增插件时，把插件 zip 放到 `plugins/<InternalName>/`，然后在 `repo.json` 和 `pluginmaster.json` 的数组里追加插件对象。
