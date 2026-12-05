@@ -49,7 +49,7 @@
     "Author": "Nero",
     "Name": "Startrail",
     "InternalName": "RaceHighlight",
-    "AssemblyVersion": "1.7.3.2",
+    "AssemblyVersion": "1.7.3.3",
     "Description": "简单的好友“视奸”小助手。一键查询好友动态，小团体不带你玩？CP 消失不见？豆芽飘忽不定？附近定位、便捷跨服、地图传送、上下线情况，让“视奸”更省心。输入 /racehl 打开 Startrail，看看你的宝宝在和谁玩 FF14！",
     "Punchline": "好友动态、玩家定位与便捷旅行",
     "ApplicableVersion": "any",
@@ -70,7 +70,7 @@
     "AcceptsFeedback": false,
     "RepoUrl": "https://github.com/Nero0421/Nero-dalamud",
     "IconUrl": "https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/plugins/RaceHighlight/icon.png",
-    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/plugins/RaceHighlight/Startrail-1.7.3.2-api15-cn.zip",
-    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/plugins/RaceHighlight/Startrail-1.7.3.2-api15-cn.zip"
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/plugins/RaceHighlight/Startrail-1.7.3.3-api15-cn.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/plugins/RaceHighlight/Startrail-1.7.3.3-api15-cn.zip"
   }
 ]
