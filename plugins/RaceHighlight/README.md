@@ -1,6 +1,6 @@
 # Startrail · 星轨工具箱
 
-Startrail 是一个《最终幻想14》工具箱。当前版本为 1.8.2.3，适用于国服 Dalamud API 15。
+Startrail 是一个《最终幻想14》工具箱。当前版本为 1.8.2.4，适用于国服 Dalamud API 15。
 
 ## 安装与打开
 
@@ -11,6 +11,14 @@ https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/pluginmaster.json
 ```
 
 输入 `/racehl` 打开工具箱。「社交助手」和「肖像工坊」可分别启用。好友名单和附近玩家共用社交助手的开关。停用模块会保留设置和资料。
+
+## 1.8.2.4 更新
+
+- 「附近玩家」和好友卡的步行导航现支持 Navex。单独启用 Navex 或原版 vnavmesh 即可，已有 vnavmesh CN 也可继续使用。
+- 两者同时启用时优先使用已就绪的 Navex。如果 Navex 仍在准备地图或缺少必要接口，星轨会尝试使用 vnavmesh。界面会显示当前使用的导航插件，途中不会自动切换。
+- 按 Shift、点击「停止导航」或输入 `/racehl stop` 可中止本次步行。星轨按计划编号释放自己的 Navex 路线，避免中断其他插件发起的移动。
+
+本版已通过离线测试，尚未在游戏内验证实际步行和按键中止。
 
 ## 1.8.2.3 更新
 
@@ -139,7 +147,7 @@ https://raw.githubusercontent.com/Nero0421/Nero-dalamud/main/pluginmaster.json
 
 ## 使用说明
 
-部分功能依赖匹配的客户端和卫月版本。环境不匹配时保留游戏原生好友名单。导航需要可用的 vnavmesh 或 VNA CN，按 Shift 可以中断。手动查询曾用名时会通过已安装的 DR 查询，使用所选角色的标识和大区。
+部分功能依赖匹配的客户端和卫月版本。环境不匹配时保留游戏原生好友名单。导航需要可用的 Navex 或 vnavmesh，按 Shift 可以中断。手动查询曾用名时会通过已安装的 DR 查询，使用所选角色的标识和大区。
 
 本地恶意标记用于提醒，不会修改游戏黑名单。Windows 通知需要单独启用。通知助手保存在 `%LOCALAPPDATA%\Startrail\Notifications`，升级时会检查自有助手。卸载插件后系统通知历史会保留。
 
